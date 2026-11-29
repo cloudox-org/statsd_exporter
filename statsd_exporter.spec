@@ -4,8 +4,8 @@
 
 Name:    statsd_exporter
 Version: 0.31.0
-Release: 1%{?dist}
-Summary: Export StatsD metrics in Prometheus format.
+Release: 2%{?dist}
+Summary: Prometheus exporter for StatsD metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/statsd_exporter
 
@@ -54,7 +54,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Sep 22 2026 Ivan Garcia
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.31.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Tue Sep 22 2026 Ivan Garcia <igarcia@cloudox.org> - 0.31.0-1
 - Bump version to 0.31.0
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.30.0
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.30.0-1
 - Initial packaging for the 0.30.0 branch
